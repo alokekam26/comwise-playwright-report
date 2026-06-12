@@ -1,0 +1,10 @@
+[2026-06-12T10:19:40.593Z] [INFO] Setup Step 1 - Login to dashboard
+[2026-06-12T10:19:40.593Z] [INFO] Navigating to /auth/login
+[2026-06-12T10:19:41.321Z] [INFO] Logging in as bo@turrant.test
+[2026-06-12T10:19:42.699Z] [INFO] Setup Step 2 - Select Customer Service
+[2026-06-12T10:19:43.130Z] [INFO] Selecting "Customer Service" app
+[2026-06-12T10:19:47.743Z] [INFO] Switching team from "Alpha Team" to "Testing"
+[2026-06-12T10:19:47.991Z] [INFO] Setup Step 3 - Open Workflows tab
+[2026-06-12T10:19:47.991Z] [INFO] Click sidebar Workflows link
+[2026-06-12T10:20:02.318Z] [INFO] Setup Step 4 - Open builder for "E2E Builder 1781259602318"
+[2026-06-12T10:20:02.318Z] [INFO] Click "New workflow" button

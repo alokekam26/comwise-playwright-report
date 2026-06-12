@@ -1,0 +1,8 @@
+[2026-06-12T10:23:03.435Z] [INFO] Setup Step 1 - Login to dashboard
+[2026-06-12T10:23:03.435Z] [INFO] Navigating to /auth/login
+[2026-06-12T10:23:04.682Z] [INFO] Logging in as bo@turrant.test
+[2026-06-12T10:23:05.769Z] [INFO] Setup Step 2 - Select Customer Service
+[2026-06-12T10:23:06.215Z] [INFO] Selecting "Customer Service" app
+[2026-06-12T10:23:15.065Z] [INFO] Switching team from "Alpha Team" to "Testing"
+[2026-06-12T10:23:15.413Z] [INFO] Setup Step 3 - Open Workflows tab
+[2026-06-12T10:23:15.413Z] [INFO] Click sidebar Workflows link

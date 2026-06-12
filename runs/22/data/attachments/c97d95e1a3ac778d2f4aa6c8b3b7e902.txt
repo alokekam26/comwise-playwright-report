@@ -1,0 +1,2 @@
+[2026-06-12T10:42:16.317Z] [INFO] Opening Resolved ?tab=resolved
+[2026-06-12T10:42:27.712Z] [INFO] Opening customer chat for slug "automated-testing-agent"

@@ -1,0 +1,4 @@
+[2026-06-12T10:28:13.985Z] [INFO] personas fixture: BO login → Customer Service → switch to Testing → /admin/personas
+[2026-06-12T10:28:13.986Z] [INFO] Auth flow: login → Customer Service → switch to "Testing" team
+[2026-06-12T10:28:13.987Z] [INFO] Navigating to /auth/login
+[2026-06-12T10:28:14.577Z] [INFO] Logging in as bo@turrant.test

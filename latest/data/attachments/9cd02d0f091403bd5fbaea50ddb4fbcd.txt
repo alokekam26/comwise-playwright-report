@@ -1,0 +1,2 @@
+[2026-06-12T10:30:47.968Z] [INFO] Click sidebar Workflows link
+[2026-06-12T10:30:48.153Z] [INFO] Click "New workflow" button

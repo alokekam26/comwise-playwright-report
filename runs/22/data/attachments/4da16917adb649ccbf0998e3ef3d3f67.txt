@@ -1,0 +1,1 @@
+[2026-06-12T10:25:52.366Z] [INFO] Opening Billing /admin/billing

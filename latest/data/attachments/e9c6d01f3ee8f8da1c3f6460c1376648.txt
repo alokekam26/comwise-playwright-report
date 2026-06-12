@@ -1,0 +1,1 @@
+[2026-06-12T10:33:44.217Z] [INFO] Opening customer chat for slug "automated-testing-agent"

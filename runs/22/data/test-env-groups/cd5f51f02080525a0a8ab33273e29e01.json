@@ -1,0 +1,1 @@
+{"id":"cd5f51f02080525a0a8ab33273e29e01","fullName":"smoke/Chat/otp/identified-flows.spec.js:24:8","name":"@P0 CHAT_E2E_001 - Full happy-path: open -> identify -> workflow -> handoff -> resolve -> CSAT","status":"skipped","testResultsByEnv":{"default":"38b8727e0e00b473fccd0c6718578d22"}}

@@ -1,0 +1,3 @@
+[2026-06-12T10:25:46.306Z] [INFO] Setup - Login → Customer Service → Workflows list
+[2026-06-12T10:25:46.306Z] [INFO] Navigating to /auth/login
+[2026-06-12T10:25:47.098Z] [INFO] Logging in as bo@turrant.test

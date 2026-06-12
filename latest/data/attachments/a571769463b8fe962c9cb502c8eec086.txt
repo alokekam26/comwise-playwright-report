@@ -1,0 +1,1 @@
+[2026-06-12T10:24:17.962Z] [INFO] Opening Plans /admin/billing/plans

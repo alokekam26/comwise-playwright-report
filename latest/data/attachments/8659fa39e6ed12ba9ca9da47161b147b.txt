@@ -1,0 +1,7 @@
+[2026-06-12T10:29:27.397Z] [INFO] Auth flow: login → Customer Service → switch to "Testing" team
+[2026-06-12T10:29:27.397Z] [INFO] Navigating to /auth/login
+[2026-06-12T10:29:27.882Z] [INFO] Logging in as bo@turrant.test
+[2026-06-12T10:29:29.453Z] [INFO] Selecting "Customer Service" app
+[2026-06-12T10:29:33.017Z] [INFO] Switching team from "Alpha Team" to "Testing"
+[2026-06-12T10:29:33.252Z] [INFO] Opening Resolved ?tab=resolved
+[2026-06-12T10:29:38.568Z] [INFO] Opening Resolved ?tab=resolved

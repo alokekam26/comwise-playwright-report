@@ -1,0 +1,10 @@
+[2026-06-12T10:30:21.998Z] [INFO] Auth flow: login → Customer Service → switch to "Alpha" team
+[2026-06-12T10:30:21.998Z] [INFO] Navigating to /auth/login
+[2026-06-12T10:30:22.559Z] [INFO] Logging in as tl.alpha@turrant.test
+[2026-06-12T10:30:24.632Z] [INFO] Selecting "Customer Service" app
+[2026-06-12T10:30:30.007Z] [INFO] Team switcher already on "Alpha Team" — no switch needed
+[2026-06-12T10:30:30.067Z] [INFO] Auth flow: login → Customer Service → switch to "Beta" team
+[2026-06-12T10:30:30.067Z] [INFO] Navigating to /auth/login
+[2026-06-12T10:30:30.742Z] [INFO] Logging in as tl.beta@turrant.test
+[2026-06-12T10:30:35.676Z] [INFO] Selecting "Customer Service" app
+[2026-06-12T10:30:49.915Z] [INFO] Team switcher already on "Beta Team" — no switch needed

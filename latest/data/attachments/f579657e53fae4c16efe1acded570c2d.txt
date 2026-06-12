@@ -1,0 +1,3 @@
+[2026-06-12T10:28:22.537Z] [INFO] Auth flow: login → Customer Service → switch to "Alpha" team
+[2026-06-12T10:28:22.537Z] [INFO] Navigating to /auth/login
+[2026-06-12T10:28:23.091Z] [INFO] Logging in as tm.alpha@turrant.test

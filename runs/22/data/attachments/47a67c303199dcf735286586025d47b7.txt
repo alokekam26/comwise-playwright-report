@@ -1,0 +1,2 @@
+[2026-06-12T10:29:42.379Z] [INFO] Opening Resolved ?tab=resolved
+[2026-06-12T10:29:47.005Z] [INFO] Opening Resolved ?tab=resolved

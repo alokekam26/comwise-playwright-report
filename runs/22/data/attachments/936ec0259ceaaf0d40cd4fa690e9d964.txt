@@ -1,0 +1,6 @@
+[2026-06-12T10:19:43.506Z] [INFO] personas fixture: BO login → Customer Service → switch to Testing → /admin/personas
+[2026-06-12T10:19:43.507Z] [INFO] Auth flow: login → Customer Service → switch to "Testing" team
+[2026-06-12T10:19:43.508Z] [INFO] Navigating to /auth/login
+[2026-06-12T10:19:44.121Z] [INFO] Logging in as bo@turrant.test
+[2026-06-12T10:19:46.313Z] [INFO] Selecting "Customer Service" app
+[2026-06-12T10:19:51.265Z] [INFO] Switching team from "Alpha Team" to "Testing"

@@ -1,0 +1,1 @@
+{"id":"ce1a7b26bede2a37593b5dfdafa14c27","fullName":"smoke/Billing/permissions-currency.spec.js:26:3","name":"@P0 BILL_124 - Cross-business subscription access blocked (IDOR)","status":"passed","testResultsByEnv":{"default":"16aba5bb80f00aa9ceb6126901630a8f"}}

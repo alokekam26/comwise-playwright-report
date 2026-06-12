@@ -1,0 +1,1 @@
+{"id":"32a205cf0d2c75bee7e7c1ccf08c5618","fullName":"smoke/Billing/thresholds-loops-impact.spec.js:31:8","name":"@P1 BILL_113 - cycle_rollover_loop opens new cycle","status":"skipped","testResultsByEnv":{"default":"c8a3daf847dbe49e94063d0fb3e94d13"}}

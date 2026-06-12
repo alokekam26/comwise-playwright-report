@@ -1,0 +1,1 @@
+{"id":"6f837b6da47be40ad515bc468ce31d47","fullName":"smoke/Personas/edge-error.spec.js:22:3","name":"@P1 PERS_101 - XSS payload in name/description rendered as text","status":"passed","testResultsByEnv":{"default":"dc49839350508927eb1f92892419338c"}}

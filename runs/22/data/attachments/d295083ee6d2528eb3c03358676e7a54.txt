@@ -1,0 +1,4 @@
+[2026-06-12T10:29:51.788Z] [INFO] Opening Resolved ?tab=resolved
+[2026-06-12T10:29:55.885Z] [INFO] Auth flow: login → Customer Service → switch to "Testing" team
+[2026-06-12T10:29:55.885Z] [INFO] Navigating to /auth/login
+[2026-06-12T10:29:56.401Z] [INFO] Logging in as bo@turrant.test

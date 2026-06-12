@@ -1,0 +1,12 @@
+[2026-06-12T10:19:47.426Z] [INFO] Auth flow: login → Customer Service → switch to "Testing" team
+[2026-06-12T10:19:47.426Z] [INFO] Navigating to /auth/login
+[2026-06-12T10:19:48.761Z] [INFO] Logging in as bo@turrant.test
+[2026-06-12T10:19:50.376Z] [INFO] Selecting "Customer Service" app
+[2026-06-12T10:19:55.146Z] [INFO] Switching team from "Alpha Team" to "Testing"
+[2026-06-12T10:19:55.380Z] [INFO] chat.setup: active team id = bed26d65-18e6-4c28-a89c-38153ca4faa0
+[2026-06-12T10:19:55.382Z] [INFO] Click sidebar Workflows link
+[2026-06-12T10:20:11.374Z] [INFO] Click "New workflow" button
+[2026-06-12T10:20:36.599Z] [INFO] chat.setup: published "E2E Chat WF 1781259611374"
+[2026-06-12T10:20:36.612Z] [INFO] Builder is open — clicking "Back to workflows"
+[2026-06-12T10:20:39.113Z] [INFO] Search workflows for "E2E Chat WF 1781259611374"
+[2026-06-12T10:20:39.501Z] [INFO] Click "New workflow" button

@@ -1,0 +1,1 @@
+{"id":"ec55a3b66d85f80f28dafaad9671192a","fullName":"smoke/Executions/cancel.spec.js:39:3","name":"@P0 EXE_055 - Cancel sends DELETE /admin/workflows/executions/{id}","status":"passed","testResultsByEnv":{"default":"06ecb3165cead16663c5d5b3e66e2fd0"}}

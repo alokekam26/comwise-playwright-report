@@ -1,0 +1,2 @@
+[2026-06-12T10:33:41.009Z] [INFO] Direct goto Personas: https://dev.comwise.turrant.ai/admin/personas
+[2026-06-12T10:33:54.015Z] [INFO] Direct goto Personas: https://dev.comwise.turrant.ai/admin/personas

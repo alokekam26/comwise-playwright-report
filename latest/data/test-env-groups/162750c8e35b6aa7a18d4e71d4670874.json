@@ -1,0 +1,1 @@
+{"id":"162750c8e35b6aa7a18d4e71d4670874","fullName":"smoke/Personas/api-get.spec.js:63:3","name":"@P2 PERS_069 - GET /admin/personas/active -> 404 when none","status":"passed","testResultsByEnv":{"default":"37e10f04fae5cf0dfd1cd2cad5ea6a1d"}}

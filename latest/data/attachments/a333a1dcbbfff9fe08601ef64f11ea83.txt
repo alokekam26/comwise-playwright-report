@@ -1,0 +1,7 @@
+[2026-06-12T10:26:50.635Z] [INFO] Setup - Login → Customer Service → Workflows → new builder
+[2026-06-12T10:26:50.635Z] [INFO] Navigating to /auth/login
+[2026-06-12T10:26:51.339Z] [INFO] Logging in as bo@turrant.test
+[2026-06-12T10:26:52.963Z] [INFO] Selecting "Customer Service" app
+[2026-06-12T10:26:59.593Z] [INFO] Switching team from "Alpha Team" to "Testing"
+[2026-06-12T10:26:59.818Z] [INFO] Click sidebar Workflows link
+[2026-06-12T10:27:19.592Z] [INFO] Click "New workflow" button

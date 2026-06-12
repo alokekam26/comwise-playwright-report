@@ -1,0 +1,1 @@
+{"id":"4df117910c6f0bd7389af2da752c92cc","fullName":"smoke/Billing/thresholds-loops-impact.spec.js:21:8","name":"@P1 BILL_106 - 80% threshold notification fires once per cycle","status":"skipped","testResultsByEnv":{"default":"c4c93f8cc6d03242f8a0a51fa4f5e9ed"}}

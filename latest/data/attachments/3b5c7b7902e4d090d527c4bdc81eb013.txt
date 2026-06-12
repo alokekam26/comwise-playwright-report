@@ -1,0 +1,2 @@
+[2026-06-12T10:24:15.875Z] [INFO] Opening /admin/executions
+[2026-06-12T10:24:17.374Z] [INFO] Opening /admin/executions

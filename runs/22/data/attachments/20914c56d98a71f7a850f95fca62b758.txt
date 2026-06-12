@@ -1,0 +1,6 @@
+[2026-06-12T10:23:30.752Z] [INFO] Auth flow: login → Customer Service → switch to "Testing" team
+[2026-06-12T10:23:30.753Z] [INFO] Navigating to /auth/login
+[2026-06-12T10:23:31.318Z] [INFO] Logging in as bo@turrant.test
+[2026-06-12T10:23:32.847Z] [INFO] Selecting "Customer Service" app
+[2026-06-12T10:23:40.911Z] [INFO] Switching team from "Alpha Team" to "Testing"
+[2026-06-12T10:23:41.184Z] [INFO] Opening customer chat for slug "automated-testing-agent"

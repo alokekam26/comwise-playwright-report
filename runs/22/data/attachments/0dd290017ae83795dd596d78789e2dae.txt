@@ -1,0 +1,3 @@
+[2026-06-12T10:28:47.283Z] [INFO] Setup - Login → Customer Service → capture Comwise origin
+[2026-06-12T10:28:47.284Z] [INFO] Navigating to /auth/login
+[2026-06-12T10:28:47.848Z] [INFO] Logging in as bo@turrant.test

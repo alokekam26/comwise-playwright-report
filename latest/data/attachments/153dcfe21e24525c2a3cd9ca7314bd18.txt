@@ -1,0 +1,2 @@
+[2026-06-12T10:19:46.371Z] [INFO] Auth flow: login → Customer Service → switch to "Testing" team
+[2026-06-12T10:19:46.371Z] [INFO] Navigating to /auth/login

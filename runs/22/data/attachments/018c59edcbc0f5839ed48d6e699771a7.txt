@@ -1,0 +1,3 @@
+[2026-06-12T10:28:23.268Z] [INFO] Auth flow: login → Customer Service → switch to "Testing" team
+[2026-06-12T10:28:23.268Z] [INFO] Navigating to /auth/login
+[2026-06-12T10:28:24.050Z] [INFO] Logging in as bo@turrant.test

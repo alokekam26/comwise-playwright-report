@@ -1,0 +1,6 @@
+[2026-06-12T10:36:14.760Z] [INFO] Direct goto Personas: https://dev.comwise.turrant.ai/admin/personas
+[2026-06-12T10:36:26.517Z] [INFO] Auth flow: login → Customer Service → switch to "Testing" team
+[2026-06-12T10:36:26.517Z] [INFO] Navigating to /auth/login
+[2026-06-12T10:36:27.082Z] [INFO] Logging in as bo@turrant.test
+[2026-06-12T10:36:28.652Z] [INFO] Selecting "Customer Service" app
+[2026-06-12T10:36:37.199Z] [INFO] Switching team from "Alpha Team" to "Testing"

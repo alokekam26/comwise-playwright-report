@@ -1,0 +1,7 @@
+[2026-06-12T10:19:44.877Z] [INFO] billing fixture: BO login → Customer Service → switch to Testing → /admin/billing
+[2026-06-12T10:19:44.879Z] [INFO] Auth flow: login → Customer Service → switch to "Testing" team
+[2026-06-12T10:19:44.879Z] [INFO] Navigating to /auth/login
+[2026-06-12T10:19:45.878Z] [INFO] Logging in as bo@turrant.test
+[2026-06-12T10:19:47.599Z] [INFO] Selecting "Customer Service" app
+[2026-06-12T10:19:52.114Z] [INFO] Switching team from "Alpha Team" to "Testing"
+[2026-06-12T10:19:52.720Z] [INFO] Opening Billing Admin /admin/billing/admin
